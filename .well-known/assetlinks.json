@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.crashlanding.kidsduay.game",
+        "sha256_cert_fingerprints": ["30:07:D0:C6:69:07:1D:25:3D:20:2F:8E:50:81:CC:C2:D6:EC:17:98:A8:6E:A4:88:A2:18:D1:92:0C:24:0F:F5"]
+      }
+    }]
